@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Nunito:wght@400;600;700;800;900&family=Amiri:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #FFF8E7;
+  --foreground: #1F2937;
+  --font-nunito: 'Nunito', system-ui, sans-serif;
+  --font-cairo: 'Cairo', 'Amiri', Tahoma, sans-serif;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-nunito);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF8E7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FDE68A;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F5B301;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Arabic typography styling */
+.arabic-heading {
+  font-family: var(--font-cairo);
+  line-height: 1.8;
+}
+
+.arabic-verse {
+  font-family: 'Amiri', var(--font-cairo), serif;
+  line-height: 2.1;
+  direction: rtl;
+}
+
+/* Islamic pattern background overlay */
+.islamic-bg-pattern {
+  background-color: #FFF8E7;
+  background-image: radial-gradient(#0F766E 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+  background-opacity: 0.05;
+}

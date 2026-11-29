@@ -1,0 +1,1367 @@
+[
+  {
+    "category": "QURAN",
+    "title": "Noble Quran & Recitation",
+    "description": "Learn the blessed Surahs with beautiful tajweed, meaning, and heartfelt reflection.",
+    "icon": "📖",
+    "color_theme": "emerald",
+    "lessons": [
+      {
+        "title": "Surah Al-Fatihah (The Opening)",
+        "arabic_text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝ الرَّحْمَٰنِ الرَّحِيمِ ۝ مَالِكِ يَوْمِ الدِّينِ",
+        "transliteration": "Bismillāhir-Raḥmānir-Raḥīm. Al-ḥamdu lillāhi Rabbil-'ālamīn. Ar-Raḥmānir-Raḥīm. Māliki Yawmid-Dīn.",
+        "explanation": "Surah Al-Fatihah is the greatest chapter of the Quran! We recite it in every single prayer unit (Rak'ah). It teaches us to praise Allah who cares for everything in the entire universe.",
+        "challenge_prompt": "Recite the first 4 verses of Surah Al-Fatihah out loud clearly!",
+        "xp_reward": 25,
+        "order_index": 1,
+        "questions": [
+          {
+            "q": "What is the English meaning of Surah Al-Fatihah?",
+            "options": [
+              "The Opening",
+              "The Dawn",
+              "The Star",
+              "The Moon"
+            ],
+            "ans": "The Opening",
+            "exp": "Al-Fatihah means 'The Opening' because it opens the Holy Quran."
+          },
+          {
+            "q": "How many verses (Ayat) are in Surah Al-Fatihah?",
+            "options": [
+              "5",
+              "7",
+              "10",
+              "3"
+            ],
+            "ans": "7",
+            "exp": "Surah Al-Fatihah has 7 precious verses."
+          },
+          {
+            "q": "In which daily prayer do we recite Surah Al-Fatihah?",
+            "options": [
+              "Only Fajr",
+              "Only Jumu'ah",
+              "In every single Rak'ah of all prayers",
+              "Only Ramadan"
+            ],
+            "ans": "In every single Rak'ah of all prayers",
+            "exp": "We recite Surah Al-Fatihah in every Rak'ah of our prayers."
+          },
+          {
+            "q": "What does 'Ar-Rahman' mean?",
+            "options": [
+              "The Creator",
+              "The Most Merciful",
+              "The Provider",
+              "The Wise"
+            ],
+            "ans": "The Most Merciful",
+            "exp": "Ar-Rahman means Allah's boundless mercy that touches all of creation."
+          },
+          {
+            "q": "Why is Surah Al-Fatihah called Umm al-Kitab (Mother of the Book)?",
+            "options": [
+              "It is the longest",
+              "It summarizes the core message of the Quran",
+              "It was written first",
+              "It has stories"
+            ],
+            "ans": "It summarizes the core message of the Quran",
+            "exp": "It contains the essence of monotheism, worship, and asking for guidance."
+          }
+        ]
+      },
+      {
+        "title": "Surah Al-Ikhlas (Pure Monotheism)",
+        "arabic_text": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+        "transliteration": "Qul huwa Allāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakun lahu kufuwan aḥad.",
+        "explanation": "Surah Al-Ikhlas teaches us that Allah is completely One, Unique, and without equal. He does not have parents or children, and nothing compares to Him.",
+        "challenge_prompt": "Recite Surah Al-Ikhlas 3 times before sleeping to earn a huge reward!",
+        "xp_reward": 20,
+        "order_index": 2,
+        "questions": [
+          {
+            "q": "What fraction of the Quran does reciting Surah Al-Ikhlas equal in reward?",
+            "options": [
+              "One-half",
+              "One-third",
+              "One-fourth",
+              "One-tenth"
+            ],
+            "ans": "One-third",
+            "exp": "The Prophet (pbuh) taught us that reciting Al-Ikhlas equals one-third of the Quran in reward."
+          },
+          {
+            "q": "What does 'As-Samad' mean?",
+            "options": [
+              "The King",
+              "The Eternal, Self-Sufficient Refuge",
+              "The Watcher",
+              "The Judge"
+            ],
+            "ans": "The Eternal, Self-Sufficient Refuge",
+            "exp": "As-Samad means Everyone depends on Allah, but Allah depends on no one."
+          },
+          {
+            "q": "Does Allah have any partners or children?",
+            "options": [
+              "Yes",
+              "Only in ancient times",
+              "No, never, Allah is One and Absolute",
+              "Maybe"
+            ],
+            "ans": "No, never, Allah is One and Absolute",
+            "exp": "Allah is One, having no partners, family, or equals."
+          },
+          {
+            "q": "How many verses are in Surah Al-Ikhlas?",
+            "options": [
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "ans": "4",
+            "exp": "Surah Al-Ikhlas consists of 4 short, powerful verses."
+          },
+          {
+            "q": "What does 'Ahad' mean in the first verse?",
+            "options": [
+              "The Strong",
+              "The One and Only",
+              "The First",
+              "The Light"
+            ],
+            "ans": "The One and Only",
+            "exp": "Ahad highlights Allah's absolute singularity and uniqueness."
+          }
+        ]
+      },
+      {
+        "title": "Surah Al-Falaq (The Daybreak)",
+        "arabic_text": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+        "transliteration": "Qul a'ūdhu bi-Rabbil-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharrin-naffāthāti fīl-'uqad. Wa min sharri ḥāsidin idhā ḥasad.",
+        "explanation": "Surah Al-Falaq is a shield of light! When we feel afraid or worried, we ask Allah, the Lord of the morning dawn, to protect us from every darkness and harm.",
+        "challenge_prompt": "Memorize the first 3 verses of Surah Al-Falaq today!",
+        "xp_reward": 20,
+        "order_index": 3,
+        "questions": [
+          {
+            "q": "What does 'Al-Falaq' mean in English?",
+            "options": [
+              "The Daybreak / Dawn",
+              "The Night",
+              "The Ocean",
+              "The Mountain"
+            ],
+            "ans": "The Daybreak / Dawn",
+            "exp": "Al-Falaq refers to the breaking of dawn that dispels darkness."
+          },
+          {
+            "q": "What are Surah Al-Falaq and Surah An-Nas called together?",
+            "options": [
+              "The Two Stars",
+              "Al-Mu'awwidhatayn (The Two Protectors)",
+              "The Short Surahs",
+              "The Gates of Jannah"
+            ],
+            "ans": "Al-Mu'awwidhatayn (The Two Protectors)",
+            "exp": "They are the two Surahs of seeking refuge with Allah from harm."
+          },
+          {
+            "q": "Who do we ask for protection in times of fear?",
+            "options": [
+              "Only Allah",
+              "Statues",
+              "The moon",
+              "Fortune tellers"
+            ],
+            "ans": "Only Allah",
+            "exp": "Believers seek protection directly from Allah, our Creator."
+          },
+          {
+            "q": "What does 'Hasid' mean in the final verse?",
+            "options": [
+              "A helper",
+              "An envious person",
+              "A friend",
+              "A traveler"
+            ],
+            "ans": "An envious person",
+            "exp": "Hasid means someone who feels jealousy or envy towards others."
+          },
+          {
+            "q": "When is it recommended to recite Surah Al-Falaq?",
+            "options": [
+              "Morning, evening, and before sleep",
+              "Only on Mondays",
+              "Only in winter",
+              "Once a year"
+            ],
+            "ans": "Morning, evening, and before sleep",
+            "exp": "The Sunnah encourages reciting it every morning, evening, and bedtime."
+          }
+        ]
+      },
+      {
+        "title": "Surah An-Nas (Mankind)",
+        "arabic_text": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
+        "transliteration": "Qul a'ūdhu bi-Rabbin-nās. Malikin-nās. Ilāhin-nās. Min sharril-waswāsil-khannās. Alladhī yuwaswisu fī ṣudūrin-nās. Minal-jinnati wan-nās.",
+        "explanation": "Surah An-Nas completes the Quran! It reminds us that Allah is the King and Lord of all people, and protects our hearts from negative whispers and bad thoughts.",
+        "challenge_prompt": "Recite the full Surah An-Nas with proper Tajweed!",
+        "xp_reward": 20,
+        "order_index": 4,
+        "questions": [
+          {
+            "q": "What does 'An-Nas' mean?",
+            "options": [
+              "Mankind / People",
+              "The Angels",
+              "The Earth",
+              "The Sun"
+            ],
+            "ans": "Mankind / People",
+            "exp": "An-Nas translates to 'Mankind' or 'The People'."
+          },
+          {
+            "q": "What does 'Al-Waswas' refer to?",
+            "options": [
+              "Kind words",
+              "The whisperer of bad thoughts",
+              "Good dreams",
+              "A soft breeze"
+            ],
+            "ans": "The whisperer of bad thoughts",
+            "exp": "Waswas means whispering doubt or temptation into the chest."
+          },
+          {
+            "q": "How many verses are in Surah An-Nas?",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "ans": "6",
+            "exp": "Surah An-Nas has 6 verses."
+          },
+          {
+            "q": "What position does Surah An-Nas hold in the Quran?",
+            "options": [
+              "The 1st",
+              "The 114th (The Last)",
+              "The 50th",
+              "The 100th"
+            ],
+            "ans": "The 114th (The Last)",
+            "exp": "Surah An-Nas is the 114th and final Surah of the Holy Quran."
+          },
+          {
+            "q": "What should a child do when having bad thoughts?",
+            "options": [
+              "Stay silent and worry",
+              "Seek refuge in Allah by reciting An-Nas",
+              "Complain to strangers",
+              "Do nothing"
+            ],
+            "ans": "Seek refuge in Allah by reciting An-Nas",
+            "exp": "Reciting An-Nas brings peace, protection, and security to our hearts."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "SALAH",
+    "title": "Daily Prayer & Connection",
+    "description": "Master Wudu, prayer timings, and connecting your heart to Allah five times every day.",
+    "icon": "🕌",
+    "color_theme": "amber",
+    "lessons": [
+      {
+        "title": "The Beauty of Wudu (Ablution)",
+        "arabic_text": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ",
+        "transliteration": "Yā ayyuhalladhīna āmanū idhā qumtum ilaṣ-ṣalāti faghsilū wujūhakum wa aydiyakum ilal-marāfiq.",
+        "explanation": "Wudu is washing with clean water before prayer. It refreshes our mind, purifies our body, and washes away minor mistakes like droplets of light!",
+        "challenge_prompt": "Practice the Wudu steps in order: Hands, Mouth, Nose, Face, Arms, Hair/Ears, Feet!",
+        "xp_reward": 20,
+        "order_index": 1,
+        "questions": [
+          {
+            "q": "What is the very first step of performing Wudu?",
+            "options": [
+              "Washing feet",
+              "Making intention (Niyyah) & saying Bismillah",
+              "Washing arms",
+              "Wiping head"
+            ],
+            "ans": "Making intention (Niyyah) & saying Bismillah",
+            "exp": "Every good deed begins with sincere intention and mentioning Allah's name."
+          },
+          {
+            "q": "How many times is it Sunnah to wash each limb during Wudu?",
+            "options": [
+              "1 or 3 times",
+              "10 times",
+              "5 times",
+              "7 times"
+            ],
+            "ans": "1 or 3 times",
+            "exp": "The Prophet (pbuh) typically washed each part up to three times."
+          },
+          {
+            "q": "Which arm do we wash first during Wudu?",
+            "options": [
+              "Left arm",
+              "Right arm",
+              "Both at once",
+              "Any arm"
+            ],
+            "ans": "Right arm",
+            "exp": "The Sunnah encourages starting with the right side in positive acts."
+          },
+          {
+            "q": "Can we perform Salah without Wudu?",
+            "options": [
+              "Yes, always",
+              "No, Wudu is a key condition for prayer",
+              "Only on holidays",
+              "Only at school"
+            ],
+            "ans": "No, Wudu is a key condition for prayer",
+            "exp": "Purity (Taharah) through Wudu is a required condition for Salah."
+          },
+          {
+            "q": "What should we avoid doing with water during Wudu?",
+            "options": [
+              "Wasting or splashing water excessively",
+              "Using clean water",
+              "Washing hands",
+              "Saying Alhamdulillah after"
+            ],
+            "ans": "Wasting or splashing water excessively",
+            "exp": "The Prophet taught us not to waste water even if at a flowing river!"
+          }
+        ]
+      },
+      {
+        "title": "The Five Daily Prayers",
+        "arabic_text": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا",
+        "transliteration": "Innaṣ-ṣalāta kānat 'alal-mu'minīna kitābam mawqūtā.",
+        "explanation": "Our 5 daily prayers (Fajr, Dhuhr, Asr, Maghrib, Isha) are like appointments with our Loving Creator. They bring calm, focus, and energy throughout our day.",
+        "challenge_prompt": "Name all 5 daily prayers in chronological order to someone in your family!",
+        "xp_reward": 20,
+        "order_index": 2,
+        "questions": [
+          {
+            "q": "How many obligatory prayers do Muslims pray each day?",
+            "options": [
+              "3",
+              "5",
+              "7",
+              "2"
+            ],
+            "ans": "5",
+            "exp": "Muslims pray five prescribed prayers every day."
+          },
+          {
+            "q": "Which prayer is performed before sunrise?",
+            "options": [
+              "Fajr",
+              "Dhuhr",
+              "Asr",
+              "Isha"
+            ],
+            "ans": "Fajr",
+            "exp": "Fajr is the dawn prayer before sunrise."
+          },
+          {
+            "q": "How many Rak'ahs are in the Maghrib prayer?",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "ans": "3",
+            "exp": "Maghrib consists of 3 Rak'ahs."
+          },
+          {
+            "q": "What direction do Muslims face during prayer?",
+            "options": [
+              "Towards the North Pole",
+              "Towards the Ka'bah in Makkah (Qiblah)",
+              "Towards the Sun",
+              "Any direction"
+            ],
+            "ans": "Towards the Ka'bah in Makkah (Qiblah)",
+            "exp": "We face the Ka'bah in Makkah, unifying Muslims worldwide."
+          },
+          {
+            "q": "Which prayer is offered right after the sun passes its zenith at midday?",
+            "options": [
+              "Dhuhr",
+              "Fajr",
+              "Maghrib",
+              "Isha"
+            ],
+            "ans": "Dhuhr",
+            "exp": "Dhuhr is the early afternoon prayer consisting of 4 Rak'ahs."
+          }
+        ]
+      },
+      {
+        "title": "Ruku' and Sujood: Postures of Humility",
+        "arabic_text": "يَا أَيُّهَا الَّذِينَ آمَنُوا ارْكَعُوا وَاسْجُدُوا وَاعْبُدُوا رَبَّكُمْ",
+        "transliteration": "Yā ayyuhalladhīna āmanūr-ka'ū wasjudū wa'budū Rabbakum.",
+        "explanation": "In Ruku' (bowing) we say 'Subhana Rabbiyal Azeem' (Glory to my Lord the Most Great). In Sujood (prostration) our forehead touches the floor, closest to Allah!",
+        "challenge_prompt": "Practice saying Subhana Rabbiyal A'la 3 times with full concentration!",
+        "xp_reward": 20,
+        "order_index": 3,
+        "questions": [
+          {
+            "q": "What do we say while in Ruku' (bowing)?",
+            "options": [
+              "Subhana Rabbiyal A'la",
+              "Subhana Rabbiyal 'Azeem",
+              "Allahu Akbar only",
+              "Alhamdulillah"
+            ],
+            "ans": "Subhana Rabbiyal 'Azeem",
+            "exp": "We glorify Allah: 'Glory to my Lord, the Magnificent'."
+          },
+          {
+            "q": "What do we say while in Sujood (prostration)?",
+            "options": [
+              "Subhana Rabbiyal A'la",
+              "Subhana Rabbiyal 'Azeem",
+              "Astaghfirullah",
+              "Bismillah"
+            ],
+            "ans": "Subhana Rabbiyal A'la",
+            "exp": "In Sujood we say: 'Glory to my Lord, the Most High'."
+          },
+          {
+            "q": "How many times do we typically repeat the phrase in Ruku and Sujood?",
+            "options": [
+              "1 time",
+              "3 times",
+              "10 times",
+              "50 times"
+            ],
+            "ans": "3 times",
+            "exp": "Repeating three times is the beautiful Sunnah of our Prophet."
+          },
+          {
+            "q": "When is a servant closest to Allah in prayer?",
+            "options": [
+              "While standing",
+              "While in Sujood (prostration)",
+              "While leaving the mosque",
+              "While looking around"
+            ],
+            "ans": "While in Sujood (prostration)",
+            "exp": "The Prophet (pbuh) said: 'The nearest a servant comes to his Lord is while he is prostrating'."
+          },
+          {
+            "q": "How many body parts touch the ground during Sujood?",
+            "options": [
+              "5",
+              "7 (forehead/nose, two palms, two knees, two feet)",
+              "4",
+              "2"
+            ],
+            "ans": "7 (forehead/nose, two palms, two knees, two feet)",
+            "exp": "Seven body parts touch the ground for a complete Sujood."
+          }
+        ]
+      },
+      {
+        "title": "Tashahhud and Salam: Peace to All",
+        "arabic_text": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ",
+        "transliteration": "At-taḥiyyātu lillāhi waṣ-ṣalawātu waṭ-ṭayyibāt, as-salāmu 'alayka ayyuhan-Nabiyyu.",
+        "explanation": "At the conclusion of our prayer, we sit peacefully for Tashahhud, sending blessings upon Prophet Muhammad (pbuh) and greeting angels and believers with Salam.",
+        "challenge_prompt": "Learn the meaning of As-Salāmu 'Alaykum: May peace be upon you!",
+        "xp_reward": 25,
+        "order_index": 4,
+        "questions": [
+          {
+            "q": "How do we end our prayer?",
+            "options": [
+              "By clapping hands",
+              "By turning the head right and left saying As-Salāmu 'Alaykum",
+              "By standing up quickly",
+              "By shouting"
+            ],
+            "ans": "By turning the head right and left saying As-Salāmu 'Alaykum",
+            "exp": "The Tasleem to the right and left concludes the prayer with peace."
+          },
+          {
+            "q": "What does 'As-Salāmu 'Alaykum' mean?",
+            "options": [
+              "Have a good day",
+              "May peace and safety from Allah be upon you",
+              "Goodbye forever",
+              "Thank you"
+            ],
+            "ans": "May peace and safety from Allah be upon you",
+            "exp": "It is an Islamic prayer of peace, mercy, and protection."
+          },
+          {
+            "q": "Who do we greet when we turn our head right and left during Tasleem?",
+            "options": [
+              "The angels and fellow worshippers",
+              "Nobody",
+              "The walls",
+              "Only birds"
+            ],
+            "ans": "The angels and fellow worshippers",
+            "exp": "We greet the recording angels on our shoulders and surrounding believers."
+          },
+          {
+            "q": "What is the Sitting position in prayer called?",
+            "options": [
+              "Jalsah / Qa'dah",
+              "Sujood",
+              "Ruku",
+              "Qiyam"
+            ],
+            "ans": "Jalsah / Qa'dah",
+            "exp": "Sitting between prostrations or for Tashahhud is called Jalsah/Qa'dah."
+          },
+          {
+            "q": "What is sending peace upon Prophet Muhammad called?",
+            "options": [
+              "Salawat",
+              "Iftar",
+              "Zakah",
+              "Hajj"
+            ],
+            "ans": "Salawat",
+            "exp": "Reciting Salawat brings ten blessings from Allah for every time we recite it!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "RAMADAN",
+    "title": "Ramadan, Fasting & Eid",
+    "description": "Discover the blessed month of Quran, fasting with patience, generous charity, and joyful Eid.",
+    "icon": "🌙",
+    "color_theme": "indigo",
+    "lessons": [
+      {
+        "title": "The Blessing of Fasting (Sawm)",
+        "arabic_text": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ",
+        "transliteration": "Yā ayyuhalladhīna āmanū kutiba 'alaykumuṣ-ṣiyāmu kamā kutiba 'alalladhīna min qablikum.",
+        "explanation": "Ramadan is the month of self-discipline and gratitude. Fasting teaches us empathy for those who have less, helps our bodies stay healthy, and brings our family together.",
+        "challenge_prompt": "Try a mini-fast (half-day or practicing fasting from complaining) this week!",
+        "xp_reward": 20,
+        "order_index": 1,
+        "questions": [
+          {
+            "q": "What is the Islamic month of fasting called?",
+            "options": [
+              "Shawwal",
+              "Ramadan",
+              "Muharram",
+              "Rajab"
+            ],
+            "ans": "Ramadan",
+            "exp": "Ramadan is the 9th month of the Islamic lunar calendar."
+          },
+          {
+            "q": "From what time to what time do Muslims fast?",
+            "options": [
+              "From sunrise to sunset",
+              "From dawn (Fajr) to sunset (Maghrib)",
+              "Only afternoon",
+              "24 hours continuous"
+            ],
+            "ans": "From dawn (Fajr) to sunset (Maghrib)",
+            "exp": "Fasting begins at true dawn (Fajr) and ends at sunset (Maghrib)."
+          },
+          {
+            "q": "What is fasting (Sawm) one of in Islam?",
+            "options": [
+              "One of the 5 Pillars of Islam",
+              "A minor hobby",
+              "A penalty",
+              "An optional trip"
+            ],
+            "ans": "One of the 5 Pillars of Islam",
+            "exp": "Fasting in Ramadan is the fourth pillar of Islam."
+          },
+          {
+            "q": "What virtue does fasting specifically develop in children and adults?",
+            "options": [
+              "Patience (Sabr) and Taqwa",
+              "Anger",
+              "Pride",
+              "Laziness"
+            ],
+            "ans": "Patience (Sabr) and Taqwa",
+            "exp": "Fasting builds self-control, empathy, and mindfulness of Allah."
+          },
+          {
+            "q": "Which holy book was revealed during the month of Ramadan?",
+            "options": [
+              "The Holy Quran",
+              "The Torah",
+              "The Gospel",
+              "The Psalms"
+            ],
+            "ans": "The Holy Quran",
+            "exp": "Allah revealed the Quran in the blessed month of Ramadan."
+          }
+        ]
+      },
+      {
+        "title": "Suhoor and Iftar: The Blessed Meals",
+        "arabic_text": "تَسَحَّرُوا فَإِنَّ فِي السُّحُورِ بَرَكَةً",
+        "transliteration": "Tasaḥḥarū fa-inna fīs-suḥūri barakah.",
+        "explanation": "Suhoor is the pre-dawn meal that gives us energy, and Iftar is the joyful sunset meal when we break our fast, traditionally with dates and water, making dua!",
+        "challenge_prompt": "Learn the Dua for breaking fast: Dhahaba az-zama'u wabtallat al-'urooq!",
+        "xp_reward": 20,
+        "order_index": 2,
+        "questions": [
+          {
+            "q": "What is the pre-dawn meal before starting the fast called?",
+            "options": [
+              "Iftar",
+              "Suhoor",
+              "Dinner",
+              "Brunch"
+            ],
+            "ans": "Suhoor",
+            "exp": "Suhoor is eaten before the Fajr adhan and holds great barakah."
+          },
+          {
+            "q": "What is the evening meal to break the fast called?",
+            "options": [
+              "Suhoor",
+              "Iftar",
+              "Snack",
+              "Lunch"
+            ],
+            "ans": "Iftar",
+            "exp": "Iftar is the joyful meal at sunset when breaking the fast."
+          },
+          {
+            "q": "What did Prophet Muhammad (pbuh) recommend breaking the fast with?",
+            "options": [
+              "Fresh dates and water",
+              "Salty chips",
+              "Soda",
+              "Heavy cake"
+            ],
+            "ans": "Fresh dates and water",
+            "exp": "Breaking the fast with dates and water is gentle on the body and Sunnah."
+          },
+          {
+            "q": "Is the Dua of a fasting person accepted before Iftar?",
+            "options": [
+              "Yes, it is among the most accepted Duas",
+              "No",
+              "Only if spoken loudly",
+              "Never"
+            ],
+            "ans": "Yes, it is among the most accepted Duas",
+            "exp": "The Dua of a fasting person at the time of breaking fast is answered."
+          },
+          {
+            "q": "Why is Suhoor encouraged by the Prophet?",
+            "options": [
+              "Because there is blessing (Barakah) in it",
+              "It is mandatory to stay awake all night",
+              "Only for travelers",
+              "It has no benefit"
+            ],
+            "ans": "Because there is blessing (Barakah) in it",
+            "exp": "The Prophet said: 'Eat Suhoor, for in Suhoor there is blessing.'"
+          }
+        ]
+      },
+      {
+        "title": "Laylatul Qadr (The Night of Power)",
+        "arabic_text": "لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+        "transliteration": "Laylatul-Qadri khayrum-min alfi shahr.",
+        "explanation": "Laylatul Qadr is a magical night in the last ten days of Ramadan. Worshipping Allah on this night is better than worshipping Him for more than a thousand months (83 years)!",
+        "challenge_prompt": "Ask Allah for forgiveness with: Allāhumma innaka 'Afuwwun tuḥibbul-'afwa fa'fu 'annī!",
+        "xp_reward": 25,
+        "order_index": 3,
+        "questions": [
+          {
+            "q": "What is Laylatul Qadr better than?",
+            "options": [
+              "100 days",
+              "1,000 months (over 83 years)",
+              "1 year",
+              "50 nights"
+            ],
+            "ans": "1,000 months (over 83 years)",
+            "exp": "Allah says in Surah Al-Qadr: 'Laylatul Qadr is better than a thousand months'."
+          },
+          {
+            "q": "In which part of Ramadan does Laylatul Qadr occur?",
+            "options": [
+              "The first three days",
+              "The middle week",
+              "The last ten odd nights",
+              "After Eid"
+            ],
+            "ans": "The last ten odd nights",
+            "exp": "We search for it especially on the odd nights of the last 10 days of Ramadan."
+          },
+          {
+            "q": "Who descends to earth on Laylatul Qadr by Allah's permission?",
+            "options": [
+              "Angels including Angel Jibril (Gabriel)",
+              "Sailors",
+              "Pilots",
+              "Kings"
+            ],
+            "ans": "Angels including Angel Jibril (Gabriel)",
+            "exp": "The angels and the Spirit (Jibril) descend with peace until the break of dawn."
+          },
+          {
+            "q": "What Dua did the Prophet teach Aisha (ra) for this night?",
+            "options": [
+              "O Allah, You are Forgiving, You love to forgive, so forgive me",
+              "Give me treasure",
+              "Make it rain",
+              "Let me sleep"
+            ],
+            "ans": "O Allah, You are Forgiving, You love to forgive, so forgive me",
+            "exp": "Allāhumma innaka 'Afuwwun tuḥibbul-'afwa fa'fu 'annī."
+          },
+          {
+            "q": "What is the mood of Laylatul Qadr until dawn?",
+            "options": [
+              "Peace and tranquility (Salam)",
+              "Stormy and loud",
+              "Frightening",
+              "Cold only"
+            ],
+            "ans": "Peace and tranquility (Salam)",
+            "exp": "Peace it is until the emergence of dawn (Surah Al-Qadr: 5)."
+          }
+        ]
+      },
+      {
+        "title": "Joy of Eid Al-Fitr and Charity (Zakat)",
+        "arabic_text": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ ۝ وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ",
+        "transliteration": "Qad aflaḥa man tazakkā. Wa dhakaras-ma Rabbihī faṣallā.",
+        "explanation": "Eid Al-Fitr is the holiday of joy, gratitude, and community! Before Eid prayer, we give Zakat Al-Fitr so every family can celebrate with delicious food and gifts.",
+        "challenge_prompt": "Share a warm Eid greeting: Eid Mubarak, Taqabbal Allahu Minna wa Minkum!",
+        "xp_reward": 20,
+        "order_index": 4,
+        "questions": [
+          {
+            "q": "What is the celebration at the end of Ramadan called?",
+            "options": [
+              "Eid Al-Adha",
+              "Eid Al-Fitr",
+              "New Year",
+              "Mawlid"
+            ],
+            "ans": "Eid Al-Fitr",
+            "exp": "Eid Al-Fitr is the Festival of Breaking the Fast."
+          },
+          {
+            "q": "What charity is given before the Eid prayer?",
+            "options": [
+              "Zakat Al-Fitr",
+              "Income tax",
+              "Mortgage",
+              "Tickets"
+            ],
+            "ans": "Zakat Al-Fitr",
+            "exp": "Zakat Al-Fitr is given to ensure poor families have festive food on Eid."
+          },
+          {
+            "q": "What should Muslims wear on Eid day?",
+            "options": [
+              "Old messy clothes",
+              "Their best, clean clothes",
+              "Pajamas all day",
+              "Uniforms"
+            ],
+            "ans": "Their best, clean clothes",
+            "exp": "It is Sunnah to take a bath (Ghusl) and wear clean, beautiful clothes."
+          },
+          {
+            "q": "What Takbeer do we recite on Eid morning?",
+            "options": [
+              "Allahu Akbar, Allahu Akbar, La ilaha illallah...",
+              "Singing rhymes",
+              "Counting numbers",
+              "Silence"
+            ],
+            "ans": "Allahu Akbar, Allahu Akbar, La ilaha illallah...",
+            "exp": "The Eid Takbeerat fill the air with praise and joy."
+          },
+          {
+            "q": "What is the common greeting shared on Eid?",
+            "options": [
+              "Eid Mubarak / Taqabbal Allahu Minna wa Minkum",
+              "Good luck",
+              "Bon voyage",
+              "See you later"
+            ],
+            "ans": "Eid Mubarak / Taqabbal Allahu Minna wa Minkum",
+            "exp": "We wish each other a blessed Eid and ask Allah to accept our deeds."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "ISLAMIC_STORIES",
+    "title": "Prophets & Wisdom",
+    "description": "Inspiring stories of Prophet Adam, Nuh, Ibrahim, and Muhammad (peace be upon them).",
+    "icon": "📜",
+    "color_theme": "sky",
+    "lessons": [
+      {
+        "title": "Prophet Nuh (Noah) and the Great Ark",
+        "arabic_text": "وَاصْنَعِ الْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا وَلَا تُخَاطِبْنِي فِي الَّذِينَ ظَلَمُوا",
+        "transliteration": "Waṣna'il-fulka bi-a'yuninā wa waḥyinā wa lā tukhāṭibnī fīlladhīna ẓalamū.",
+        "explanation": "Prophet Nuh called his people to goodness with patience for 950 years! When they refused, Allah commanded him to build an Ark and saved the believers and animals in pairs.",
+        "challenge_prompt": "Reflect on how patience and trusting Allah always lead to safety!",
+        "xp_reward": 20,
+        "order_index": 1,
+        "questions": [
+          {
+            "q": "What was Prophet Nuh commanded to build on dry land?",
+            "options": [
+              "A palace",
+              "A massive Ark / Ship",
+              "A tall tower",
+              "A fortress"
+            ],
+            "ans": "A massive Ark / Ship",
+            "exp": "Allah told Nuh to build the Ark to rescue the faithful and animals."
+          },
+          {
+            "q": "For how many years did Prophet Nuh call his people to Allah?",
+            "options": [
+              "50 years",
+              "950 years",
+              "100 years",
+              "20 years"
+            ],
+            "ans": "950 years",
+            "exp": "Surah Al-Ankabut mentions he remained among them for 950 years calling them to good."
+          },
+          {
+            "q": "How did Prophet Nuh select animals to board the Ark?",
+            "options": [
+              "A pair of every kind (male and female)",
+              "Only birds",
+              "Only desert animals",
+              "None"
+            ],
+            "ans": "A pair of every kind (male and female)",
+            "exp": "He was told to carry a pair of each species to preserve life."
+          },
+          {
+            "q": "Where did the Ark finally come to rest safely?",
+            "options": [
+              "Mount Judi",
+              "Mount Everest",
+              "The Pacific Ocean",
+              "In Cairo"
+            ],
+            "ans": "Mount Judi",
+            "exp": "The Quran confirms: 'And it rested upon Mount Judi' (Surah Hud: 44)."
+          },
+          {
+            "q": "What is the greatest lesson from Prophet Nuh's story?",
+            "options": [
+              "Patience and unwavering trust in Allah",
+              "Giving up easily",
+              "Disobedience",
+              "Building towers"
+            ],
+            "ans": "Patience and unwavering trust in Allah",
+            "exp": "True patience in doing what is right always succeeds with Allah's help."
+          }
+        ]
+      },
+      {
+        "title": "Prophet Ibrahim (Abraham) the Friend of Allah",
+        "arabic_text": "وَاتَّخَذَ اللَّهُ إِبْرَاهِيمَ خَلِيلًا",
+        "transliteration": "Wattakhadhallāhu Ibrāhīma khalīlā.",
+        "explanation": "Prophet Ibrahim used his sharp intellect to understand that the sun, moon, and stars are created things. He chose to worship only the Creator of the universe, becoming Khalilullah (Friend of Allah).",
+        "challenge_prompt": "Look at the night sky and reflect on Who created the shining stars!",
+        "xp_reward": 20,
+        "order_index": 2,
+        "questions": [
+          {
+            "q": "What special title is given to Prophet Ibrahim?",
+            "options": [
+              "Khalilullah (The Friend of Allah)",
+              "The Captain",
+              "The Traveler",
+              "The King"
+            ],
+            "ans": "Khalilullah (The Friend of Allah)",
+            "exp": "Allah took Ibrahim as an intimate friend due to his devotion."
+          },
+          {
+            "q": "What did Prophet Ibrahim build in Makkah with his son Ismail?",
+            "options": [
+              "The Ka'bah",
+              "A lighthouse",
+              "A canal",
+              "A museum"
+            ],
+            "ans": "The Ka'bah",
+            "exp": "Together, Ibrahim and Ismail raised the foundations of the holy Ka'bah."
+          },
+          {
+            "q": "What happened when Ibrahim was thrown into the huge fire by his people?",
+            "options": [
+              "Allah made the fire cool and peaceful for him",
+              "He was burned",
+              "It rained for weeks",
+              "He ran away"
+            ],
+            "ans": "Allah made the fire cool and peaceful for him",
+            "exp": "Allah said: 'O fire, be coolness and safety upon Ibrahim!'"
+          },
+          {
+            "q": "What did Ibrahim ask when he saw the setting star and moon?",
+            "options": [
+              "I do not love things that set; I turn to the Creator of the heavens",
+              "I want to catch them",
+              "They are gods",
+              "Nothing"
+            ],
+            "ans": "I do not love things that set; I turn to the Creator of the heavens",
+            "exp": "He used logical reasoning that created things cannot be God."
+          },
+          {
+            "q": "Which major Islamic holiday commemorates Ibrahim and Ismail's sacrifice?",
+            "options": [
+              "Eid Al-Adha",
+              "Eid Al-Fitr",
+              "Muharram",
+              "Arbaeen"
+            ],
+            "ans": "Eid Al-Adha",
+            "exp": "Eid Al-Adha remembers their complete obedience and willingness to sacrifice for Allah."
+          }
+        ]
+      },
+      {
+        "title": "Prophet Yunus (Jonah) and the Whale",
+        "arabic_text": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+        "transliteration": "Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
+        "explanation": "Inside the dark belly of a giant whale beneath the ocean waves, Prophet Yunus turned to Allah with this powerful prayer of repentance, and Allah rescued him safely!",
+        "challenge_prompt": "Memorize the Dua of Prophet Yunus: Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn!",
+        "xp_reward": 25,
+        "order_index": 3,
+        "questions": [
+          {
+            "q": "Where did Prophet Yunus find himself after being swallowed?",
+            "options": [
+              "Inside the belly of a whale in deep seas",
+              "In a cave",
+              "On a desert island",
+              "In a castle"
+            ],
+            "ans": "Inside the belly of a whale in deep seas",
+            "exp": "A large fish/whale swallowed him by Allah's divine decree."
+          },
+          {
+            "q": "What was the famous Dua Prophet Yunus recited in the darkness?",
+            "options": [
+              "Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn",
+              "Alhamdulillah only",
+              "Rabbana atina fid-dunya",
+              "Bismillah"
+            ],
+            "ans": "Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn",
+            "exp": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers."
+          },
+          {
+            "q": "What plant did Allah grow over Yunus to heal and shade him when he came ashore?",
+            "options": [
+              "A gourd / pumpkin plant (Yaqtin)",
+              "An apple tree",
+              "A palm tree",
+              "A rose bush"
+            ],
+            "ans": "A gourd / pumpkin plant (Yaqtin)",
+            "exp": "Allah provided a soothing gourd plant with large leaves for shade and healing."
+          },
+          {
+            "q": "Does Allah answer the person who calls upon Him with Yunus's Dua?",
+            "options": [
+              "Yes, the Prophet said no believer calls with it except Allah answers",
+              "No",
+              "Only prophets",
+              "Only once"
+            ],
+            "ans": "Yes, the Prophet said no believer calls with it except Allah answers",
+            "exp": "Prophet Muhammad said this supplication removes distress for any believer."
+          },
+          {
+            "q": "What was the lesson of Yunus's journey?",
+            "options": [
+              "Never lose hope and always turn to Allah in repentance",
+              "Swimming is bad",
+              "Stay angry",
+              "Do not travel"
+            ],
+            "ans": "Never lose hope and always turn to Allah in repentance",
+            "exp": "Even in the deepest darkness, Allah hears our prayers and forgives us."
+          }
+        ]
+      },
+      {
+        "title": "Prophet Muhammad (pbuh): The Mercy to the Worlds",
+        "arabic_text": "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ",
+        "transliteration": "Wa mā arsalnāka illā raḥmatal-lil-'ālamīn.",
+        "explanation": "Our beloved Prophet Muhammad (pbuh) was known even before prophethood as As-Sadiq Al-Amin (The Truthful and Trustworthy). He taught us gentleness, kindness to animals, and loving our neighbors.",
+        "challenge_prompt": "Send peace and blessings upon Prophet Muhammad (peace be upon him) 10 times!",
+        "xp_reward": 25,
+        "order_index": 4,
+        "questions": [
+          {
+            "q": "What were the Prophet's nicknames among his people before prophethood?",
+            "options": [
+              "As-Sadiq Al-Amin (The Truthful & Trustworthy)",
+              "The Merchant",
+              "The Warrior",
+              "The Poet"
+            ],
+            "ans": "As-Sadiq Al-Amin (The Truthful & Trustworthy)",
+            "exp": "Everyone trusted him with their valuables and knew he never told a lie."
+          },
+          {
+            "q": "Where was Prophet Muhammad (pbuh) born?",
+            "options": [
+              "Makkah",
+              "Madinah",
+              "Jerusalem",
+              "Damascus"
+            ],
+            "ans": "Makkah",
+            "exp": "He was born in the blessed city of Makkah in the Year of the Elephant."
+          },
+          {
+            "q": "In which cave did the Prophet receive the first revelation of the Quran?",
+            "options": [
+              "Cave Hira",
+              "Cave Thawr",
+              "Cave of Treasures",
+              "Cave of Seven Sleepers"
+            ],
+            "ans": "Cave Hira",
+            "exp": "Angel Jibril came to him in Cave Hira on Jabal an-Nour with the word 'Iqra' (Read!)."
+          },
+          {
+            "q": "What was the very first word revealed from the Quran?",
+            "options": [
+              "Iqra' (Read / Recite!)",
+              "Qul (Say!)",
+              "Al-Hamd (Praise)",
+              "Qum (Arise!)"
+            ],
+            "ans": "Iqra' (Read / Recite!)",
+            "exp": "The first command given to humanity in the Quran is to read and seek knowledge in Allah's name."
+          },
+          {
+            "q": "How did the Prophet treat children, animals, and elderly people?",
+            "options": [
+              "With immense tenderness, gentleness, and respect",
+              "Harshly",
+              "He ignored them",
+              "Strictly without smiles"
+            ],
+            "ans": "With immense tenderness, gentleness, and respect",
+            "exp": "He was sent as a mercy to all creation, playing with children and feeding animals."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "MUSLIM_CHARACTER",
+    "title": "Muslim Character & Akhlaq",
+    "description": "Golden manners: honesty, smiling, honoring parents, and showing love to neighbors and friends.",
+    "icon": "💖",
+    "color_theme": "rose",
+    "lessons": [
+      {
+        "title": "Honoring Parents (Birr al-Walidayn)",
+        "arabic_text": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+        "transliteration": "Wa qaḍā Rabbuka allā ta'budū illā iyyāhu wa bil-wālidayni iḥsānā.",
+        "explanation": "Allah commands us to be gentle and respectful to our mothers and fathers. Listening to them, smiling, and helping them around the home opens the highest gates of Paradise!",
+        "challenge_prompt": "Give both your parents a warm hug, say thank you, and make dua for them!",
+        "xp_reward": 20,
+        "order_index": 1,
+        "questions": [
+          {
+            "q": "Who did the Prophet say deserves our best companionship three times?",
+            "options": [
+              "Your mother",
+              "Your coach",
+              "Your neighbor",
+              "Your classmate"
+            ],
+            "ans": "Your mother",
+            "exp": "The Prophet repeated 'Your mother, your mother, your mother' before mentioning 'your father'."
+          },
+          {
+            "q": "What word are we forbidden to say to our parents in frustration?",
+            "options": [
+              "'Uff' (expressing disrespect or grumbling)",
+              "'Yes'",
+              "'Please'",
+              "'Thank you'"
+            ],
+            "ans": "'Uff' (expressing disrespect or grumbling)",
+            "exp": "Surah Al-Isra instructs us not to even say a dismissive 'Uff' to our parents."
+          },
+          {
+            "q": "What is the beautiful Quranic Dua for our parents?",
+            "options": [
+              "Rabbi irḥamhumā kamā rabbayānī ṣaghīrā",
+              "Allahumma barik",
+              "Bismillah",
+              "Allahu Akbar"
+            ],
+            "ans": "Rabbi irḥamhumā kamā rabbayānī ṣaghīrā",
+            "exp": "'My Lord, have mercy upon them as they brought me up when I was small.'"
+          },
+          {
+            "q": "How can a young Muslim earn Allah's pleasure at home?",
+            "options": [
+              "By obeying and pleasing their parents with a kind smile",
+              "By arguing",
+              "By making messes",
+              "By shouting"
+            ],
+            "ans": "By obeying and pleasing their parents with a kind smile",
+            "exp": "The Prophet taught: 'The pleasure of the Lord lies in the pleasure of the parents'."
+          },
+          {
+            "q": "Is helping your parents with chores considered an act of worship?",
+            "options": [
+              "Yes, with sincere intention it brings great reward",
+              "No",
+              "Only if paid",
+              "Never"
+            ],
+            "ans": "Yes, with sincere intention it brings great reward",
+            "exp": "Every kind service done with good intention for family earns reward from Allah."
+          }
+        ]
+      },
+      {
+        "title": "The Power of Truthfulness (Sidq)",
+        "arabic_text": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ",
+        "transliteration": "Yā ayyuhalladhīna āmanuttaqullāha wa kūnū ma'aṣ-ṣādiqīn.",
+        "explanation": "Telling the truth makes our heart feel light and courageous! A Muslim speaks honestly even when it is difficult, because Allah loves honest boys and girls.",
+        "challenge_prompt": "Commit to speaking only pure truth today, with courage and kindness!",
+        "xp_reward": 20,
+        "order_index": 2,
+        "questions": [
+          {
+            "q": "What does truthfulness (Sidq) lead to, according to the Hadith?",
+            "options": [
+              "Righteousness, and righteousness leads to Paradise (Jannah)",
+              "Confusion",
+              "Arguments",
+              "Sadness"
+            ],
+            "ans": "Righteousness, and righteousness leads to Paradise (Jannah)",
+            "exp": "The Prophet said truthfulness guides to virtue, and virtue guides to Paradise."
+          },
+          {
+            "q": "Does a brave Muslim tell the truth even when making a mistake?",
+            "options": [
+              "Yes, admitting mistakes honestly is true bravery",
+              "No, they make up excuses",
+              "They blame others",
+              "They stay silent"
+            ],
+            "ans": "Yes, admitting mistakes honestly is true bravery",
+            "exp": "Honesty cleanses mistakes and earns respect from everyone."
+          },
+          {
+            "q": "Is lying allowed when playing games or joking?",
+            "options": [
+              "No, the Prophet taught to avoid false statements even in jest",
+              "Yes, anytime",
+              "It does not matter",
+              "Only with friends"
+            ],
+            "ans": "No, the Prophet taught to avoid false statements even in jest",
+            "exp": "Prophet Muhammad warned against lying even when making people laugh."
+          },
+          {
+            "q": "What does telling lies lead to in the long run?",
+            "options": [
+              "Losing trust and earning Allah's displeasure",
+              "Winning friends",
+              "Confidence",
+              "Safety"
+            ],
+            "ans": "Losing trust and earning Allah's displeasure",
+            "exp": "Falsehood destroys trust and leads to wrongdoing."
+          },
+          {
+            "q": "What is the inner feeling of being honest?",
+            "options": [
+              "Peace, lightness, and inner confidence",
+              "Guilt",
+              "Fear",
+              "Anxiety"
+            ],
+            "ans": "Peace, lightness, and inner confidence",
+            "exp": "Truthfulness brings tranquility (Tuma'ninah) to the soul."
+          }
+        ]
+      },
+      {
+        "title": "Smiling and Spreading Peace",
+        "arabic_text": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+        "transliteration": "Tabassumuka fī wajhi akhīka laka ṣadaqah.",
+        "explanation": "A bright smile costs nothing, but it brightens someone's entire day! The Prophet taught us that smiling at others is counted as charity (Sadaqah) in our scales.",
+        "challenge_prompt": "Smile brightly and greet 3 people with 'As-Salāmu 'Alaykum' today!",
+        "xp_reward": 20,
+        "order_index": 3,
+        "questions": [
+          {
+            "q": "What did the Prophet (pbuh) say about smiling in your brother's face?",
+            "options": [
+              "It is an act of charity (Sadaqah)",
+              "It is a waste of time",
+              "It is only for parties",
+              "It is disliked"
+            ],
+            "ans": "It is an act of charity (Sadaqah)",
+            "exp": "Smiling warmly spreads happiness and counts as charity."
+          },
+          {
+            "q": "What does 'Sadaqah' mean in Islam?",
+            "options": [
+              "Voluntary charity and acts of kindness",
+              "Punishment",
+              "A contract",
+              "A test"
+            ],
+            "ans": "Voluntary charity and acts of kindness",
+            "exp": "Sadaqah includes any positive, selfless act done for Allah's sake."
+          },
+          {
+            "q": "Was Prophet Muhammad known to smile often?",
+            "options": [
+              "Yes, his companions said they never saw anyone smile more than him",
+              "No, he was always frowning",
+              "Rarely",
+              "Never"
+            ],
+            "ans": "Yes, his companions said they never saw anyone smile more than him",
+            "exp": "Abdullah ibn Harith said: 'I have never seen anyone who smiled more than the Messenger of Allah.'"
+          },
+          {
+            "q": "How does greeting someone with Salam make communities feel?",
+            "options": [
+              "Loved, unified, and peaceful",
+              "Divided",
+              "Suspicious",
+              "No difference"
+            ],
+            "ans": "Loved, unified, and peaceful",
+            "exp": "The Prophet said spreading peace fosters mutual love and affection."
+          },
+          {
+            "q": "Can children give charity even without money?",
+            "options": [
+              "Yes, by smiling, helping, removing litter, and speaking kind words",
+              "No, only rich people can",
+              "Never",
+              "Only adults"
+            ],
+            "ans": "Yes, by smiling, helping, removing litter, and speaking kind words",
+            "exp": "Every good deed, cheerful greeting, and helpful gesture is charity!"
+          }
+        ]
+      },
+      {
+        "title": "Kindness to Animals and the Environment",
+        "arabic_text": "ارْحَمُوا مَن فِي الْأَرْضِ يَرْحَمْكُم مَّن فِي السَّمَاءِ",
+        "transliteration": "Ir-ḥamū man fīl-arḍi yar-ḥamkum man fīs-samā'.",
+        "explanation": "Islam teaches that Allah's mercy embraces all living creatures! A woman was forgiven by Allah simply for giving water to a thirsty dog using her shoe.",
+        "challenge_prompt": "Leave a small bowl of fresh water for birds or water a thirsty plant today!",
+        "xp_reward": 25,
+        "order_index": 4,
+        "questions": [
+          {
+            "q": "How did a person earn Allah's forgiveness according to the famous Hadith?",
+            "options": [
+              "By drawing water from a well to quench the thirst of a panting dog",
+              "By winning a race",
+              "By building a wall",
+              "By sleeping"
+            ],
+            "ans": "By drawing water from a well to quench the thirst of a panting dog",
+            "exp": "Allah appreciated this act of pure compassion and granted forgiveness."
+          },
+          {
+            "q": "Are we allowed to hurt or tease animals in Islam?",
+            "options": [
+              "No, hurting animals is strictly prohibited and a major sin",
+              "Yes, if bored",
+              "Only small animals",
+              "It does not matter"
+            ],
+            "ans": "No, hurting animals is strictly prohibited and a major sin",
+            "exp": "A woman was punished for locking up a cat without feeding it; mercy is required."
+          },
+          {
+            "q": "What should a Muslim do if they see litter or a harmful stone on the pathway?",
+            "options": [
+              "Remove it from the path as an act of charity and faith",
+              "Kick it further",
+              "Ignore it",
+              "Take a picture and leave"
+            ],
+            "ans": "Remove it from the path as an act of charity and faith",
+            "exp": "Removing harmful objects from the road is a branch of true faith (Iman)."
+          },
+          {
+            "q": "What does planting a tree that humans or birds eat from count as?",
+            "options": [
+              "Ongoing charity (Sadaqah Jariyah)",
+              "A chore only",
+              "Loss of money",
+              "Nothing"
+            ],
+            "ans": "Ongoing charity (Sadaqah Jariyah)",
+            "exp": "Whenever any bird or person eats from what you plant, it is counted as charity for you."
+          },
+          {
+            "q": "Complete the Hadith: 'Show mercy to those on earth, and...'",
+            "options": [
+              "The One in the heavens will show mercy to you",
+              "You will be rich",
+              "Everyone will clap",
+              "Nothing will happen"
+            ],
+            "ans": "The One in the heavens will show mercy to you",
+            "exp": "Compassion attracts Allah's infinite mercy upon us."
+          }
+        ]
+      }
+    ]
+  }
+]

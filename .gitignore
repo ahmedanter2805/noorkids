@@ -1,5 +1,7 @@
 # dependencies
 /node_modules
+/frontend/node_modules
+/backend/vendor
 /.pnp
 .pnp.js
 
@@ -8,7 +10,9 @@
 
 # next.js
 /.next/
+/frontend/.next/
 /out/
+/frontend/out/
 
 # production
 /build
@@ -25,13 +29,17 @@ yarn-error.log*
 # local env files
 .env
 .env*.local
+backend/.env
+frontend/.env.local
 
-# sqlite local database
+# sqlite & temp databases
 dev.db
 dev.db-journal
 *.db
 *.db-journal
+backend/database/database.sqlite
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+frontend/next-env.d.ts
