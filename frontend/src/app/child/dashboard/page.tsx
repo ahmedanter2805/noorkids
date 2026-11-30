@@ -6,6 +6,7 @@ import RoleGuard from '@/components/RoleGuard';
 import NoorCompanion from '@/components/NoorCompanion';
 import SmartNextLesson from '@/components/SmartNextLesson';
 import ChildPhotoBackdrop from '@/components/ChildPhotoBackdrop';
+import ChildPhotoUploader from '@/components/ChildPhotoUploader';
 import { api, LearningPath } from '@/lib/api';
 import { useAuth } from '@/context/AuthContext';
 import { Flame, Sparkles, BookOpen, Trophy, ArrowRight, CheckCircle2 } from 'lucide-react';
@@ -61,9 +62,10 @@ export default function ChildDashboardPage() {
               <h1 className="text-2xl sm:text-3xl font-black text-ink">
                 {dashboardData?.child?.full_name || user?.full_name}!
               </h1>
-              <p className="text-xs sm:text-sm text-ink-light font-medium mt-0.5">
+              <p className="text-xs sm:text-sm text-ink-light font-medium mt-0.5 mb-2">
                 May Allah bless your day with bright learning and kind deeds.
               </p>
+              <ChildPhotoUploader />
             </div>
           </div>
 
@@ -103,6 +105,37 @@ export default function ChildDashboardPage() {
         {/* Smart Next Lesson Recommendation Card */}
         <div className="mb-8">
           <SmartNextLesson recommendation={dashboardData?.smart_next_lesson} />
+        </div>
+
+        {/* Recitation Coach Feature Card */}
+        <div className="mb-8 bg-gradient-to-r from-teal-50 via-white to-amber-50 rounded-[20px] p-6 sm:p-8 shadow-card-warm border-2 border-teal/30 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+          <div className="flex items-center gap-5">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-teal text-white flex items-center justify-center text-4xl shadow-bubbly shrink-0">
+              🎙️
+            </div>
+            <div>
+              <div className="flex items-center gap-2 mb-1">
+                <span className="text-xs font-black uppercase tracking-wider bg-gold text-ink px-3 py-0.5 rounded-full shadow-sm">
+                  ميزة حصرية جديدة ✨
+                </span>
+                <span className="text-xs font-bold text-teal">مدرب التلاوة الذكي</span>
+              </div>
+              <h3 className="text-xl sm:text-2xl font-black text-ink">
+                مدرب التلاوة القرآني التفاعلي (Recitation Coach)
+              </h3>
+              <p className="text-xs sm:text-sm text-ink-light font-medium mt-1 max-w-xl">
+                تلو السور القصيرة (الفاتحة، الإخلاص، الفلق، الناس) كلمة بكلمة عبر المايكروفون، واكسب النجوم والنقاط بصوتك العذب! 🌟
+              </p>
+            </div>
+          </div>
+
+          <Link
+            href="/recitation-coach"
+            className="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-teal hover:bg-teal-hover text-white font-black py-3.5 px-6 rounded-xl shadow-bubbly text-sm transition-all whitespace-nowrap"
+          >
+            <span>ابدأ التلاوة الآن</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
         </div>
 
         {/* 5 Learning Paths Grid */}

@@ -16,7 +16,26 @@ export default function PathDetailPage() {
     async function loadPath() {
       try {
         const res = await api.getPath(id as string);
-        setPath(res.path);
+        const p = res.path;
+        if (p && typeof window !== 'undefined') {
+          const completedIds: number[] = JSON.parse(localStorage.getItem('nk_completed_lessons') || '[]');
+          if (p.lessons) {
+            let compCount = 0;
+            p.lessons.forEach((l) => {
+              if (completedIds.includes(Number(l.id))) {
+                if (!l.progress) {
+                  l.progress = { is_completed: true, completion_percentage: 100, best_quiz_score: null, quiz_failed_pending: false };
+                } else {
+                  l.progress.is_completed = true;
+                }
+              }
+              if (l.progress?.is_completed) compCount++;
+            });
+            p.completed_lessons_count = Math.max(p.completed_lessons_count || 0, compCount);
+            p.progress_percentage = p.lessons.length > 0 ? Math.round((compCount / p.lessons.length) * 100) : 0;
+          }
+        }
+        setPath(p);
       } catch (err) {
         console.error('Failed to load path', err);
       } finally {

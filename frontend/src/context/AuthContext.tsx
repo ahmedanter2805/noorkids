@@ -30,11 +30,13 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   // Zero Header Flash: Hydrate instantly from localStorage on initial render
   useEffect(() => {
+    let initialUser: User | null = null;
     try {
       const cachedUser = localStorage.getItem('nk_user');
       const token = localStorage.getItem('nk_token');
       if (cachedUser && token) {
-        setUser(JSON.parse(cachedUser));
+        initialUser = JSON.parse(cachedUser);
+        setUser(initialUser);
       }
     } catch {
       // ignore JSON parse error
@@ -50,11 +52,15 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
             localStorage.setItem('nk_user', JSON.stringify(res.user));
           }
         })
-        .catch(() => {
-          // Token expired or invalid
-          localStorage.removeItem('nk_token');
-          localStorage.removeItem('nk_user');
-          setUser(null);
+        .catch((err) => {
+          // Do NOT aggressively wipe session if we have a valid cachedUser
+          // (prevents unexpected logouts on page navigation, mobile reloads, or offline use)
+          console.warn('Session background check noticed:', err?.message || err);
+          if (!initialUser) {
+            localStorage.removeItem('nk_token');
+            localStorage.removeItem('nk_user');
+            setUser(null);
+          }
         })
         .finally(() => {
           setLoading(false);

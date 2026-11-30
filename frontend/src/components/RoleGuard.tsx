@@ -25,6 +25,21 @@ export default function RoleGuard({ children, allowedRoles }: RoleGuardProps) {
   }
 
   if (!user) {
+    // Immediate localStorage fallback to prevent redirect flash during page navigation
+    if (typeof window !== 'undefined') {
+      try {
+        const cached = localStorage.getItem('nk_user');
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          if (parsed && allowedRoles.includes(parsed.role)) {
+            return <>{children}</>;
+          }
+        }
+      } catch {
+        // ignore
+      }
+    }
+
     return (
       <div className="min-h-[70vh] flex items-center justify-center p-6">
         <div className="bg-white rounded-[20px] shadow-card-warm p-8 max-w-md w-full text-center border border-amber-100">
