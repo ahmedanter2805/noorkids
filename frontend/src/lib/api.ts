@@ -1,4 +1,13 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL || '/api';
+// Normalize API_URL: If NEXT_PUBLIC_API_URL points to localhost or is missing, use relative '/api'
+const getApiUrl = (): string => {
+  const envUrl = process.env.NEXT_PUBLIC_API_URL;
+  if (envUrl && !envUrl.includes('localhost') && !envUrl.includes('127.0.0.1')) {
+    return envUrl;
+  }
+  return '/api';
+};
+
+const API_URL = getApiUrl();
 
 export interface User {
   id: number;
