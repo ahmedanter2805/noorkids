@@ -31,6 +31,7 @@ yarn-error.log*
 .env*.local
 backend/.env
 frontend/.env.local
+NOORKIDS_ACCOUNTS_AND_PASSWORDS.txt
 
 # sqlite & temp databases
 dev.db

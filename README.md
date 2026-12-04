@@ -1,6 +1,9 @@
 # NoorKids v3 — Gamified Islamic Learning Platform for Children
 
-A modern, production-grade, decoupled full-stack web application designed for interactive Islamic learning for young children, parents, and teachers.
+> 🌐 **Live Production App:** [https://noorkids-sable.vercel.app/](https://noorkids-sable.vercel.app/)
+> 📂 **GitHub Repository:** [https://github.com/ahmedanter2805/noorkids](https://github.com/ahmedanter2805/noorkids)
+
+A modern, production-grade, decoupled full-stack web application designed for interactive Islamic learning for young children (ages 5–12), parents, and teachers.
 
 Built around the sacred learning cycle: **Learn → Interact → Practice → Earn → Progress**.
 
@@ -65,11 +68,16 @@ NoorKids v3 adopts a strictly decoupled **Client-Server Architecture**:
    - 20 Quizzes & 100 Multiple-Choice Questions (5 per lesson)
    - Real-time XP, level calculation, and daily streaks
 
-4. **Interactive Quran Recitation Coach:**
-   - Listen mode: speech synthesis audio playback of verses
-   - Recite mode: Web Speech API microphone recognition (`ar-SA`)
+4. **Interactive Quran Recitation Coach (`/recitation-coach` & Quran Lessons):**
+   - Pick short Surahs (Al-Fatiha, Al-Ikhlas, Al-Falaq, An-Nas) with interactive word-by-word chips
+   - Listen mode: `speechSynthesis` audio playback for full Surah or individual words (`ar-SA`)
+   - Recite mode: Web Speech API microphone recognition (`ar-SA`) with Arabic normalization (tashkeel, alef/hamza, ta marbuta)
+   - Word-by-word feedback (Mint Green `#CFF3EA` for matched, Warm Gold `#FEF3C7` for practice), 1–3 star rating, encouraging Arabic feedback, and +30 XP reward
    - "Try without microphone" fallback simulation for universal compatibility
-   - Word-by-word comparison (Mint Green for matched, Warm Gold for missed)
+
+5. **NoorBot AI Islamic Teacher (`/child/chat` & `/api/noorbot`):**
+   - Connected to `/api/noorbot` with Gemini / OpenAI support + built-in authentic Islamic fallback responses
+   - Kid-safe teacher persona (simple Arabic, 2–4 short sentences, warm tone, suggested question chips, conversation history)
 
 5. **Noor Companion Mascot:**
    - Visual evolution based on child level:

@@ -49,6 +49,13 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
       [child.id]
     );
 
+    const unlockedBadgesRes = await query(
+      `SELECT b.*, bc.unlocked_at FROM badges b
+       JOIN badge_child bc ON bc.badge_id = b.id
+       WHERE bc.child_id = $1 ORDER BY bc.unlocked_at DESC`,
+      [child.id]
+    );
+
     return NextResponse.json({
       child,
       path_progress: pathProgress,
@@ -56,6 +63,7 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
         ...r,
         lesson: { title: r.lesson_title, learning_path: { title: r.path_title } },
       })),
+      unlocked_badges: unlockedBadgesRes.rows,
       smart_next_lesson: null,
     });
   } catch (err: any) {

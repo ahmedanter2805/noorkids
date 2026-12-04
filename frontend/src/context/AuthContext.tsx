@@ -71,9 +71,26 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const DEMO_FALLBACKS: Record<string, User> = {
-    'omar@noorkids.com': {
+    'admin@noorkids.com': {
       id: 1,
-      full_name: 'Omar Anter',
+      full_name: 'Ustadh Zayd (Admin)',
+      email: 'admin@noorkids.com',
+      role: 'ADMIN',
+    },
+    'parent@noorkids.com': {
+      id: 2,
+      full_name: 'Dr. Fatima Al-Hassan',
+      email: 'parent@noorkids.com',
+      role: 'PARENT',
+      parent: {
+        id: 1,
+        phone_number: '+966 50 123 4567',
+        children_count: 2,
+      },
+    },
+    'omar@noorkids.com': {
+      id: 3,
+      full_name: 'Omar Al-Hassan',
       email: 'omar@noorkids.com',
       role: 'CHILD',
       child: {
@@ -81,15 +98,15 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         age: 9,
         avatar: '👦',
         photo_path: null,
-        photo_consent: true,
+        photo_consent: false,
         xp: 235,
         level: 3,
         streak: 5,
       },
     },
     'sara@noorkids.com': {
-      id: 2,
-      full_name: 'Sara Anter',
+      id: 4,
+      full_name: 'Sara Al-Hassan',
       email: 'sara@noorkids.com',
       role: 'CHILD',
       child: {
@@ -97,28 +114,11 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         age: 7,
         avatar: '👧',
         photo_path: null,
-        photo_consent: true,
+        photo_consent: false,
         xp: 40,
         level: 1,
         streak: 2,
       },
-    },
-    'parent@noorkids.com': {
-      id: 3,
-      full_name: 'Parent User',
-      email: 'parent@noorkids.com',
-      role: 'PARENT',
-      parent: {
-        id: 1,
-        phone_number: '+201000000000',
-        children_count: 2,
-      },
-    },
-    'admin@noorkids.com': {
-      id: 4,
-      full_name: 'Admin User',
-      email: 'admin@noorkids.com',
-      role: 'ADMIN',
     },
   };
 

@@ -12,7 +12,7 @@ export async function POST(req: NextRequest, { params }: { params: { id: string 
     const { answers } = await req.json();
     const child = user.child;
 
-    const quizRes = await query(`SELECT * FROM quizzes WHERE id = $1 LIMIT 1`, [params.id]);
+    const quizRes = await query(`SELECT * FROM quizzes WHERE id = $1 OR lesson_id = $1 LIMIT 1`, [params.id]);
     const quiz = quizRes.rows[0];
     if (!quiz) return NextResponse.json({ message: 'Quiz not found' }, { status: 404 });
 
